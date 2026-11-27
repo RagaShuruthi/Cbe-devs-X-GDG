@@ -89,14 +89,24 @@ export const Footer: React.FC = () => {
         {/* Bottom Copyright Row */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono-tech text-xs text-[#c4b5fd]">
           <span>CBE DEVS × GDG — developers &amp; makers in Coimbatore</span>
-          <a
-            href="https://forms.gle/pPXyXaZBRDRKAYoGA"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[#fde68a] hover:underline font-bold"
-          >
-            Session Feedback Form ↗
-          </a>
+          <div className="flex flex-wrap items-center gap-6">
+            <a
+              href="https://cbedevs.pages.dev/updates"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#ede9fe] hover:text-[#fde68a] hover:underline font-semibold"
+            >
+              CBE DEVS Updates ↗
+            </a>
+            <a
+              href="https://forms.gle/pPXyXaZBRDRKAYoGA"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#fde68a] hover:underline font-bold"
+            >
+              Session Feedback Form ↗
+            </a>
+          </div>
         </div>
       </div>
     </footer>
