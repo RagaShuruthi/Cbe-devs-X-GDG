@@ -78,6 +78,27 @@ export const Footer: React.FC = () => {
               </a>
 
               <a
+                href="https://www.instagram.com/cbedevs.ai?utm_source=ig_web_button_share_sheet&hvrq=ZDNlZDc0MzIxNw=="
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center justify-between py-5 border-b border-[#312e81] font-mono-tech text-xs sm:text-sm font-semibold uppercase tracking-[0.08em] text-[#ffffff] hover:text-[#fde68a] transition-colors"
+              >
+                <span>FOLLOW US ON INSTAGRAM</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  className="w-5 h-5"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+
+              <a
                 href="https://cbedevs.pages.dev"
                 target="_blank"
                 rel="noopener noreferrer"
