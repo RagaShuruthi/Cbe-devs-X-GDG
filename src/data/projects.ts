@@ -6,7 +6,7 @@ export interface CommunityProject {
   summary: string;
   goals: string[];
   exploreUrl: string;
-  contributeUrl: string;
+  contributeUrl?: string;
 }
 
 export const COMMUNITY_PROJECTS: CommunityProject[] = [
@@ -42,6 +42,5 @@ export const COMMUNITY_PROJECTS: CommunityProject[] = [
       'Reduce repetitive manual work',
     ],
     exploreUrl: 'https://cbedevs.pages.dev/',
-    contributeUrl: 'https://forms.gle/pPXyXaZBRDRKAYoGA',
   },
 ];

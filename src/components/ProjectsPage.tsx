@@ -67,15 +67,17 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onBackHome }) => {
                   Explore Project
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
-                <a
-                  href={project.contributeUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="button-light py-2.5 px-4 text-xs flex-1"
-                >
-                  <GitPullRequest className="w-3.5 h-3.5 text-[#5b21b6]" />
-                  Contribute
-                </a>
+                {project.contributeUrl && (
+                  <a
+                    href={project.contributeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="button-light py-2.5 px-4 text-xs flex-1"
+                  >
+                    <GitPullRequest className="w-3.5 h-3.5 text-[#5b21b6]" />
+                    Contribute
+                  </a>
+                )}
               </div>
             </article>
           ))}
