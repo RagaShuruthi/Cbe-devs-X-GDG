@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Globe } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
@@ -76,6 +76,16 @@ export const Footer: React.FC = () => {
                   <circle cx="4" cy="4" r="2" />
                 </svg>
               </a>
+
+              <a
+                href="https://cbedevs.pages.dev/updates"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center justify-between py-5 border-b border-[#312e81] font-mono-tech text-xs sm:text-sm font-semibold uppercase tracking-[0.08em] text-[#ffffff] hover:text-[#fde68a] transition-colors"
+              >
+                <span>VISIT OUR WEBSITE &amp; UPDATES</span>
+                <Globe className="w-5 h-5 transition-transform group-hover:rotate-12" />
+              </a>
             </div>
 
             <div className="mt-6 flex justify-end">
@@ -87,26 +97,16 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Copyright Row */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono-tech text-xs text-[#c4b5fd]">
+        <div className="pt-8 pr-16 sm:pr-20 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono-tech text-xs text-[#c4b5fd]">
           <span>CBE DEVS × GDG — developers &amp; makers in Coimbatore</span>
-          <div className="flex flex-wrap items-center gap-6">
-            <a
-              href="https://cbedevs.pages.dev/updates"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#ede9fe] hover:text-[#fde68a] hover:underline font-semibold"
-            >
-              CBE DEVS Updates ↗
-            </a>
-            <a
-              href="https://forms.gle/pPXyXaZBRDRKAYoGA"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#fde68a] hover:underline font-bold"
-            >
-              Session Feedback Form ↗
-            </a>
-          </div>
+          <a
+            href="https://forms.gle/pPXyXaZBRDRKAYoGA"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#fde68a] hover:underline font-bold"
+          >
+            Session Feedback Form ↗
+          </a>
         </div>
       </div>
     </footer>
