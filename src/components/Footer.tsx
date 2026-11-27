@@ -78,12 +78,12 @@ export const Footer: React.FC = () => {
               </a>
 
               <a
-                href="https://cbedevs.pages.dev/updates"
+                href="https://cbedevs.pages.dev"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center justify-between py-5 border-b border-[#312e81] font-mono-tech text-xs sm:text-sm font-semibold uppercase tracking-[0.08em] text-[#ffffff] hover:text-[#fde68a] transition-colors"
               >
-                <span>VISIT OUR WEBSITE &amp; UPDATES</span>
+                <span>VISIT OUR WEBSITE</span>
                 <Globe className="w-5 h-5 transition-transform group-hover:rotate-12" />
               </a>
             </div>
