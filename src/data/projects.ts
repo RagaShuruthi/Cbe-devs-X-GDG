@@ -22,7 +22,6 @@ export const COMMUNITY_PROJECTS: CommunityProject[] = [
       'Zero generated prose — source-linked publisher headlines',
       'Transparent source labels & searchable archive',
       'Static build output via GitHub Pages & Actions',
-      'Built by Jayaragul N · CBE Devs',
     ],
     exploreUrl: 'https://jayaragul.github.io/THE_VISSION/',
     contributeUrl: 'https://github.com/Jayaragul/THE_VISSION',
@@ -41,6 +40,6 @@ export const COMMUNITY_PROJECTS: CommunityProject[] = [
       'Automated personalization',
       'Reduce repetitive manual work',
     ],
-    exploreUrl: 'https://cbedevs.pages.dev/',
+    exploreUrl: 'https://certibatch-automated-bulk-certifica.vercel.app',
   },
 ];
